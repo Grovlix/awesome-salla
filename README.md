@@ -89,6 +89,7 @@ Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTIN
 - [Salla MCP Server (adshaa)](https://github.com/adshaa/salla-mcp-server) - Community MCP server for managing Salla stores, products and orders from AI assistants.
 - [Salla MCP Server (theYahia)](https://github.com/theYahia/salla-mcp) - Community MCP server exposing Salla products and orders to AI agents.
 - [Salla Partners Agent Kit](https://github.com/SallaApp/salla-partners-agent-kit) - Official skills that teach coding agents how to build and publish Salla apps.
+- [Store Guard](https://github.com/Yousofalali/store-guard) - Open-source AI-readiness audit for Salla storefronts: crawls a store, scores 10 categories from AI crawler access to product schema, and produces an Arabic RTL report with a SHA-256 attestation receipt.
 
 ## Learning | التعلم
 
